@@ -1,0 +1,2 @@
+pip install pytmx
+pip install pygame_functions

@@ -1,0 +1,225 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "assets/start_map/map/village.tmx",
+    "expandedProjectPaths": [
+        "assets/img/pixel_lands_village",
+        "assets/img",
+        ".",
+        "assets"
+    ],
+    "fileStates": {
+        "": {
+            "scaleInDock": 2
+        },
+        "#Castle_corner1": {
+            "dynamicWrapping": false,
+            "scaleInEditor": 1
+        },
+        "#Castle_wall2": {
+            "scaleInEditor": 1
+        },
+        "#a": {
+            "dynamicWrapping": true
+        },
+        "assets/img/pixel_lands_village/MainLev2.0.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "assets/img/pixel_lands_village/Object.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/img/pixel_lands_village/ground_demo.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1.5,
+            "scaleInEditor": 1
+        },
+        "assets/img/pixel_lands_village/objects_demo.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/img/pixel_lands_village/pi.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1.5,
+            "scaleInEditor": 1
+        },
+        "assets/img/pixel_lands_village/pixel_lands_village.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 2
+        },
+        "assets/img/pixel_lands_village/premade_buildings_demo.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "assets/img/pixel_lands_village/zda.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/img/starter_map/cave/cave.tsx": {
+            "scaleInDock": 0.5,
+            "scaleInEditor": 1
+        },
+        "assets/img/starter_map/main_map.tmj": {
+            "scale": 1,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 283.5,
+                "y": 233.5
+            }
+        },
+        "assets/img/starter_map/main_map.tmj#MainLev2.0": {
+            "scaleInDock": 1
+        },
+        "assets/img/starter_map/main_map.tmj#Object": {
+            "scaleInDock": 1
+        },
+        "assets/img/starter_map/main_map.tmj#decorative": {
+            "scaleInDock": 1
+        },
+        "assets/img/starter_map/path/Grass_Middle.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/img/starter_map/path/Path_Tile.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/img/starter_map/starter_map.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 880.5,
+                "y": 879.5
+            }
+        },
+        "assets/start_map/map/naamloos.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 930.5,
+                "y": 513.5
+            }
+        },
+        "assets/start_map/map/village.tmx": {
+            "scale": 8,
+            "selectedLayer": 8,
+            "viewCenter": {
+                "x": -113.8125,
+                "y": 119.3125
+            }
+        },
+        "assets/start_map/map/village.tmx#TilesetFloor": {
+            "scaleInDock": 2
+        },
+        "assets/start_map/tilesets/ground_demo.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/start_map/tilesets/tsx/Dungeon_Tiles.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/Floors.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/Floors_Tiles.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/Props.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/Rocks.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/Roofs.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/Shadows.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/TilesetFloor.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/start_map/tilesets/tsx/Tools.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/Vegetation.tsx": {
+            "scaleInDock": 0.015625,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/Wall_Tiles.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/Wall_Variations.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/Walls.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/Water_tiles.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/start_map/tilesets/tsx/atlas_16x.tsx": {
+            "scaleInDock": 2
+        },
+        "assets/start_map/tilesets/tsx/atlas_32x.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/start_map/tilesets/tsx/ground_demo.tsx": {
+            "scaleInDock": 3
+        },
+        "assets/start_map/tilesets/tsx/houses.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/start_map/tilesets/tsx/objects_demo.tsx": {
+            "scaleInDock": 2
+        },
+        "assets/start_map/tilesets/tsx/walls_roofs_doors_demo.tsx": {
+            "scaleInDock": 1
+        },
+        "assets/start_map/tilesets/walls_roofs_doors_demo.tsx": {
+            "scaleInDock": 1
+        },
+        "pixel_village.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "openFiles": [
+        "assets/start_map/map/village.tmx",
+        "assets/start_map/tilesets/tsx/Vegetation.tsx"
+    ],
+    "project": "",
+    "property.type": "bool",
+    "recentFiles": [
+        "assets/start_map/tilesets/tsx/Vegetation.tsx",
+        "assets/start_map/map/village.tmx",
+        "assets/start_map/tilesets/tsx/Water_tiles.tsx",
+        "assets/start_map/tilesets/tsx/Wall_Variations.tsx",
+        "assets/start_map/tilesets/tsx/Wall_Tiles.tsx",
+        "assets/start_map/tilesets/tsx/Floors_Tiles.tsx",
+        "assets/start_map/tilesets/tsx/Dungeon_Tiles.tsx",
+        "assets/start_map/tilesets/tsx/Walls.tsx",
+        "assets/start_map/tilesets/tsx/Shadows.tsx",
+        "assets/start_map/tilesets/tsx/Roofs.tsx",
+        "assets/start_map/tilesets/tsx/Props.tsx",
+        "assets/start_map/tilesets/tsx/Tools.tsx"
+    ]
+}
